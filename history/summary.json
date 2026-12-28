@@ -5,15 +5,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/forgoodeyesonly.eu.ico",
     "slug": "homepage",
     "status": "down",
-    "uptime": "99.23%",
-    "uptimeDay": "99.64%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "98.59%",
+    "uptime": "99.22%",
+    "uptimeDay": "89.95%",
+    "uptimeWeek": "98.56%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "98.56%",
     "time": 1758,
     "timeDay": 0,
     "timeWeek": 1713,
-    "timeMonth": 2211,
+    "timeMonth": 2281,
     "timeYear": 1699,
     "dailyMinutesDown": {
       "2025-12-30": 19,
@@ -55,7 +55,7 @@
       "2026-09-30": 794,
       "2026-10-04": 719,
       "2026-11-12": 452,
-      "2026-12-28": 5
+      "2026-12-28": 145
     }
   },
   {
@@ -64,15 +64,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog.forgoodeyesonly.eu.ico",
     "slug": "blog",
     "status": "down",
-    "uptime": "99.24%",
-    "uptimeDay": "99.65%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.99%",
-    "uptimeYear": "98.67%",
+    "uptime": "99.23%",
+    "uptimeDay": "89.96%",
+    "uptimeWeek": "98.57%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "98.64%",
     "time": 1782,
     "timeDay": 470,
     "timeWeek": 1373,
-    "timeMonth": 1828,
+    "timeMonth": 1854,
     "timeYear": 1624,
     "dailyMinutesDown": {
       "2025-12-30": 18,
@@ -112,7 +112,7 @@
       "2026-09-30": 794,
       "2026-10-04": 719,
       "2026-11-12": 452,
-      "2026-12-28": 5
+      "2026-12-28": 145
     }
   },
   {
@@ -132,7 +132,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-28": 169,
+      "2026-12-28": 308,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
@@ -513,7 +513,7 @@
     "time": 907,
     "timeDay": 937,
     "timeWeek": 849,
-    "timeMonth": 935,
+    "timeMonth": 934,
     "timeYear": 905,
     "dailyMinutesDown": {
       "2026-06-27": 68
