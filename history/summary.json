@@ -4,17 +4,17 @@
     "url": "https://forgoodeyesonly.eu",
     "icon": "https://icons.duckduckgo.com/ip3/forgoodeyesonly.eu.ico",
     "slug": "homepage",
-    "status": "up",
-    "uptime": "99.22%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "down",
+    "uptime": "99.23%",
+    "uptimeDay": "99.64%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "98.59%",
     "time": 1758,
-    "timeDay": 2416,
-    "timeWeek": 2541,
-    "timeMonth": 2232,
-    "timeYear": 1700,
+    "timeDay": 0,
+    "timeWeek": 1713,
+    "timeMonth": 2211,
+    "timeYear": 1699,
     "dailyMinutesDown": {
       "2025-12-30": 19,
       "2025-12-31": 24,
@@ -54,7 +54,8 @@
       "2026-09-11": 286,
       "2026-09-30": 794,
       "2026-10-04": 719,
-      "2026-11-12": 452
+      "2026-11-12": 452,
+      "2026-12-28": 5
     }
   },
   {
@@ -62,17 +63,17 @@
     "url": "https://blog.forgoodeyesonly.eu",
     "icon": "https://icons.duckduckgo.com/ip3/blog.forgoodeyesonly.eu.ico",
     "slug": "blog",
-    "status": "up",
+    "status": "down",
     "uptime": "99.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "98.67%",
-    "time": 1784,
-    "timeDay": 2356,
-    "timeWeek": 1770,
-    "timeMonth": 1835,
-    "timeYear": 1628,
+    "time": 1782,
+    "timeDay": 470,
+    "timeWeek": 1373,
+    "timeMonth": 1828,
+    "timeYear": 1624,
     "dailyMinutesDown": {
       "2025-12-30": 18,
       "2025-12-31": 24,
@@ -110,7 +111,8 @@
       "2026-09-11": 133,
       "2026-09-30": 794,
       "2026-10-04": 719,
-      "2026-11-12": 452
+      "2026-11-12": 452,
+      "2026-12-28": 5
     }
   },
   {
@@ -130,7 +132,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 284,
+      "2026-12-28": 169,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -493,8 +496,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -508,10 +510,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 908,
-    "timeDay": 1048,
-    "timeWeek": 846,
-    "timeMonth": 920,
+    "time": 907,
+    "timeDay": 937,
+    "timeWeek": 849,
+    "timeMonth": 935,
     "timeYear": 905,
     "dailyMinutesDown": {
       "2026-06-27": 68
